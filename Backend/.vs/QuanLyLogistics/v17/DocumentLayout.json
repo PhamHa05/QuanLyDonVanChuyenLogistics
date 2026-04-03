@@ -1,0 +1,901 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\dal\\helper\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|solutionrelative:dal\\helper\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310F6A32-5211-4D49-90DE-5A3A31758AEA}|Getway\\Gateway.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\getway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{310F6A32-5211-4D49-90DE-5A3A31758AEA}|Getway\\Gateway.csproj|solutionrelative:getway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\testapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|solutionrelative:testapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\testapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|solutionrelative:testapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\testapi\\controllers\\nguoidungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|solutionrelative:testapi\\controllers\\nguoidungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\testapi\\controllers\\giaodichcodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|solutionrelative:testapi\\controllers\\giaodichcodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310F6A32-5211-4D49-90DE-5A3A31758AEA}|Getway\\Gateway.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\getway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{310F6A32-5211-4D49-90DE-5A3A31758AEA}|Getway\\Gateway.csproj|solutionrelative:getway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\dal\\interfaces\\isukientrangthairepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\isukientrangthairepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\testapi\\controllers\\diemgiaohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|solutionrelative:testapi\\controllers\\diemgiaohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\testapi\\controllers\\donvanchuyencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|solutionrelative:testapi\\controllers\\donvanchuyencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\testapi\\controllers\\tuyenduongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|solutionrelative:testapi\\controllers\\tuyenduongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\testapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|solutionrelative:testapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\testapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|solutionrelative:testapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\testapi\\testapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|solutionrelative:testapi\\testapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\bll\\nguoidungbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|solutionrelative:bll\\nguoidungbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\dal\\nguoidungrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|solutionrelative:dal\\nguoidungrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\models\\nguoidungmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|solutionrelative:models\\nguoidungmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\dal\\donvanchuyenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|solutionrelative:dal\\donvanchuyenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\dal\\giaodichcodrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|solutionrelative:dal\\giaodichcodrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\dal\\tuyenduongrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|solutionrelative:dal\\tuyenduongrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\testapi\\controllers\\sukientrangthaicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|solutionrelative:testapi\\controllers\\sukientrangthaicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\testapi\\controllers\\taixecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ADECD36-56FF-45BE-A8AB-E11EACBBB81B}|TestAPI\\Logistics.csproj|solutionrelative:testapi\\controllers\\taixecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\models\\sukientrangthaimodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|solutionrelative:models\\sukientrangthaimodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\models\\giaodichcodmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|solutionrelative:models\\giaodichcodmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\models\\donvanchuyenmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|solutionrelative:models\\donvanchuyenmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\bll\\giaodichcodbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|solutionrelative:bll\\giaodichcodbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\bll\\interfaces\\igiaodichcodbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|solutionrelative:bll\\interfaces\\igiaodichcodbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\dal\\interfaces\\igiaodichcodrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\igiaodichcodrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{310F6A32-5211-4D49-90DE-5A3A31758AEA}|Getway\\Gateway.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\getway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{310F6A32-5211-4D49-90DE-5A3A31758AEA}|Getway\\Gateway.csproj|solutionrelative:getway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\TRAN HA\\AppData\\Local\\SourceServer\\0c6cb7ccde37518a999934afb1509356c537fd82c0bcb186caf3959ee30bcab0\\QuanLyLogistics\\DAL\\Helper\\DatabaseHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\bll\\diemgiaohangbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|solutionrelative:bll\\diemgiaohangbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\bll\\interfaces\\idiemgiaohangbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|solutionrelative:bll\\interfaces\\idiemgiaohangbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\models\\diemgiaohangmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|solutionrelative:models\\diemgiaohangmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\dal\\diemgiaohangrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|solutionrelative:dal\\diemgiaohangrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\dal\\sukientrangthairepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|solutionrelative:dal\\sukientrangthairepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\bll\\sukientrangthaibusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|solutionrelative:bll\\sukientrangthaibusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\bll\\interfaces\\isukientrangthaibusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|solutionrelative:bll\\interfaces\\isukientrangthaibusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\dal\\interfaces\\idiemgiaohangrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\idiemgiaohangrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\dal\\interfaces\\inguoidungrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\inguoidungrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\dal\\helper\\interfaces\\idatabasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|solutionrelative:dal\\helper\\interfaces\\idatabasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\dal\\interfaces\\itaixerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\itaixerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\bll\\interfaces\\ituyenduongbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|solutionrelative:bll\\interfaces\\ituyenduongbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\bll\\tuyenduongbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|solutionrelative:bll\\tuyenduongbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\dal\\interfaces\\ituyenduongrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\ituyenduongrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\models\\tuyenduongmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|solutionrelative:models\\tuyenduongmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\models\\taixemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|solutionrelative:models\\taixemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\bll\\interfaces\\itaixebusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|solutionrelative:bll\\interfaces\\itaixebusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\bll\\taixebusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|solutionrelative:bll\\taixebusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\dal\\taixerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|solutionrelative:dal\\taixerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\models\\searchrequest\\taixesearchrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|solutionrelative:models\\searchrequest\\taixesearchrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\dal\\interfaces\\idonvanchuyenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D3FE41-71E3-49E9-A028-5F71E12E5470}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\idonvanchuyenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\models\\searchrequest\\donvanchuyensearchrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BD7B60-B473-4C02-A5BA-2A6B2AAADADA}|Models\\Models.csproj|solutionrelative:models\\searchrequest\\donvanchuyensearchrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\bll\\donvanchuyenbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|solutionrelative:bll\\donvanchuyenbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|e:\\cong nghe web va ung dung\\btl\\backend\\bll\\interfaces\\idonvanchuyenbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EDF39E0-45B1-4CBD-9298-AE37DEDB47AF}|BLL\\BLL.csproj|solutionrelative:bll\\interfaces\\idonvanchuyenbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Program.cs",
+              "RelativeDocumentMoniker": "TestAPI\\Program.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Program.cs",
+              "RelativeToolTip": "TestAPI\\Program.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAlwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:01:29.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "TestAPI\\appsettings.json",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\appsettings.json",
+              "RelativeToolTip": "TestAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-16T14:41:24.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Getway\\ocelot.json",
+              "RelativeDocumentMoniker": "Getway\\ocelot.json",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Getway\\ocelot.json",
+              "RelativeToolTip": "Getway\\ocelot.json",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T04:33:48.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Getway\\Program.cs",
+              "RelativeDocumentMoniker": "Getway\\Program.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Getway\\Program.cs",
+              "RelativeToolTip": "Getway\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAlwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T01:36:03.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NguoiDungController.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Controllers\\NguoiDungController.cs",
+              "RelativeDocumentMoniker": "TestAPI\\Controllers\\NguoiDungController.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Controllers\\NguoiDungController.cs",
+              "RelativeToolTip": "TestAPI\\Controllers\\NguoiDungController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wCEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T08:37:48.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Helper\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DAL\\Helper\\DatabaseHelper.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Helper\\DatabaseHelper.cs",
+              "RelativeToolTip": "DAL\\Helper\\DatabaseHelper.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAlwDEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T04:14:36.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GiaoDichCODController.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Controllers\\GiaoDichCODController.cs",
+              "RelativeDocumentMoniker": "TestAPI\\Controllers\\GiaoDichCODController.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Controllers\\GiaoDichCODController.cs",
+              "RelativeToolTip": "TestAPI\\Controllers\\GiaoDichCODController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:32:42.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "TestAPI\\WeatherForecast.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\WeatherForecast.cs",
+              "RelativeToolTip": "TestAPI\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T14:41:22.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ISuKienTrangThaiRepository.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Interfaces\\ISuKienTrangThaiRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\ISuKienTrangThaiRepository.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Interfaces\\ISuKienTrangThaiRepository.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\ISuKienTrangThaiRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T04:09:41.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TestAPI.http",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\TestAPI.http",
+              "RelativeDocumentMoniker": "TestAPI\\TestAPI.http",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\TestAPI.http",
+              "RelativeToolTip": "TestAPI\\TestAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-16T14:41:16.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DiemGiaoHangController.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Controllers\\DiemGiaoHangController.cs",
+              "RelativeDocumentMoniker": "TestAPI\\Controllers\\DiemGiaoHangController.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Controllers\\DiemGiaoHangController.cs",
+              "RelativeToolTip": "TestAPI\\Controllers\\DiemGiaoHangController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T14:42:34.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TuyenDuongController.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Controllers\\TuyenDuongController.cs",
+              "RelativeDocumentMoniker": "TestAPI\\Controllers\\TuyenDuongController.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Controllers\\TuyenDuongController.cs",
+              "RelativeToolTip": "TestAPI\\Controllers\\TuyenDuongController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T01:22:20.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "TestAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "TestAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T14:42:30.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DonVanChuyenController.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Controllers\\DonVanChuyenController.cs",
+              "RelativeDocumentMoniker": "TestAPI\\Controllers\\DonVanChuyenController.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Controllers\\DonVanChuyenController.cs",
+              "RelativeToolTip": "TestAPI\\Controllers\\DonVanChuyenController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T01:22:15.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "NguoiDungRepository.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\NguoiDungRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\NguoiDungRepository.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\NguoiDungRepository.cs",
+              "RelativeToolTip": "DAL\\NguoiDungRepository.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAcwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T06:57:24.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NguoiDungBusiness.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\NguoiDungBusiness.cs",
+              "RelativeDocumentMoniker": "BLL\\NguoiDungBusiness.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\NguoiDungBusiness.cs",
+              "RelativeToolTip": "BLL\\NguoiDungBusiness.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAADwvzMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T06:57:33.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TuyenDuongRepository.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\TuyenDuongRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\TuyenDuongRepository.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\TuyenDuongRepository.cs",
+              "RelativeToolTip": "DAL\\TuyenDuongRepository.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAAwIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T03:52:15.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "NguoiDungModel.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\NguoiDungModel.cs",
+              "RelativeDocumentMoniker": "Models\\NguoiDungModel.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\NguoiDungModel.cs",
+              "RelativeToolTip": "Models\\NguoiDungModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T04:09:52.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DonVanChuyenRepository.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\DonVanChuyenRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\DonVanChuyenRepository.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\DonVanChuyenRepository.cs",
+              "RelativeToolTip": "DAL\\DonVanChuyenRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:46:31.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GiaoDichCODRepository.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\GiaoDichCODRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\GiaoDichCODRepository.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\GiaoDichCODRepository.cs",
+              "RelativeToolTip": "DAL\\GiaoDichCODRepository.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAiwFEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:50:18.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SuKienTrangThaiController.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Controllers\\SuKienTrangThaiController.cs",
+              "RelativeDocumentMoniker": "TestAPI\\Controllers\\SuKienTrangThaiController.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Controllers\\SuKienTrangThaiController.cs",
+              "RelativeToolTip": "TestAPI\\Controllers\\SuKienTrangThaiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T01:22:04.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TaiXeController.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Controllers\\TaiXeController.cs",
+              "RelativeDocumentMoniker": "TestAPI\\Controllers\\TaiXeController.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\TestAPI\\Controllers\\TaiXeController.cs",
+              "RelativeToolTip": "TestAPI\\Controllers\\TaiXeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:43:27.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GiaoDichCODBusiness.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\GiaoDichCODBusiness.cs",
+              "RelativeDocumentMoniker": "BLL\\GiaoDichCODBusiness.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\GiaoDichCODBusiness.cs",
+              "RelativeToolTip": "BLL\\GiaoDichCODBusiness.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAiwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:51:17.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IGiaoDichCODRepository.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Interfaces\\IGiaoDichCODRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IGiaoDichCODRepository.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Interfaces\\IGiaoDichCODRepository.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IGiaoDichCODRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:49:59.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SuKienTrangThaiModel.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\SuKienTrangThaiModel.cs",
+              "RelativeDocumentMoniker": "Models\\SuKienTrangThaiModel.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\SuKienTrangThaiModel.cs",
+              "RelativeToolTip": "Models\\SuKienTrangThaiModel.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAEBVwBAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T04:09:53.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DonVanChuyenModel.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\DonVanChuyenModel.cs",
+              "RelativeDocumentMoniker": "Models\\DonVanChuyenModel.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\DonVanChuyenModel.cs",
+              "RelativeToolTip": "Models\\DonVanChuyenModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:46:20.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GiaoDichCODModel.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\GiaoDichCODModel.cs",
+              "RelativeDocumentMoniker": "Models\\GiaoDichCODModel.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\GiaoDichCODModel.cs",
+              "RelativeToolTip": "Models\\GiaoDichCODModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:35:17.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IGiaoDichCODBusiness.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\Interfaces\\IGiaoDichCODBusiness.cs",
+              "RelativeDocumentMoniker": "BLL\\Interfaces\\IGiaoDichCODBusiness.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\Interfaces\\IGiaoDichCODBusiness.cs",
+              "RelativeToolTip": "BLL\\Interfaces\\IGiaoDichCODBusiness.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:50:33.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Getway\\appsettings.json",
+              "RelativeDocumentMoniker": "Getway\\appsettings.json",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Getway\\appsettings.json",
+              "RelativeToolTip": "Getway\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T04:33:57.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DiemGiaoHangBusiness.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\DiemGiaoHangBusiness.cs",
+              "RelativeDocumentMoniker": "BLL\\DiemGiaoHangBusiness.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\DiemGiaoHangBusiness.cs",
+              "RelativeToolTip": "BLL\\DiemGiaoHangBusiness.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwBwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:38:59.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IDiemGiaoHangBusiness.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\Interfaces\\IDiemGiaoHangBusiness.cs",
+              "RelativeDocumentMoniker": "BLL\\Interfaces\\IDiemGiaoHangBusiness.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\Interfaces\\IDiemGiaoHangBusiness.cs",
+              "RelativeToolTip": "BLL\\Interfaces\\IDiemGiaoHangBusiness.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:41:53.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\TRAN HA\\AppData\\Local\\SourceServer\\0c6cb7ccde37518a999934afb1509356c537fd82c0bcb186caf3959ee30bcab0\\QuanLyLogistics\\DAL\\Helper\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\TRAN HA\\AppData\\Local\\SourceServer\\0c6cb7ccde37518a999934afb1509356c537fd82c0bcb186caf3959ee30bcab0\\QuanLyLogistics\\DAL\\Helper\\DatabaseHelper.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAWwDAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:17:59.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DiemGiaoHangModel.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\DiemGiaoHangModel.cs",
+              "RelativeDocumentMoniker": "Models\\DiemGiaoHangModel.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\DiemGiaoHangModel.cs",
+              "RelativeToolTip": "Models\\DiemGiaoHangModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:37:03.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DiemGiaoHangRepository.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\DiemGiaoHangRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\DiemGiaoHangRepository.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\DiemGiaoHangRepository.cs",
+              "RelativeToolTip": "DAL\\DiemGiaoHangRepository.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAiwHoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:39:04.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SuKienTrangThaiRepository.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\SuKienTrangThaiRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\SuKienTrangThaiRepository.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\SuKienTrangThaiRepository.cs",
+              "RelativeToolTip": "DAL\\SuKienTrangThaiRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwB4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T04:08:21.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ISuKienTrangThaiBusiness.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\Interfaces\\ISuKienTrangThaiBusiness.cs",
+              "RelativeDocumentMoniker": "BLL\\Interfaces\\ISuKienTrangThaiBusiness.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\Interfaces\\ISuKienTrangThaiBusiness.cs",
+              "RelativeToolTip": "BLL\\Interfaces\\ISuKienTrangThaiBusiness.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T04:25:20.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SuKienTrangThaiBusiness.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\SuKienTrangThaiBusiness.cs",
+              "RelativeDocumentMoniker": "BLL\\SuKienTrangThaiBusiness.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\SuKienTrangThaiBusiness.cs",
+              "RelativeToolTip": "BLL\\SuKienTrangThaiBusiness.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAiwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:51:18.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IDiemGiaoHangRepository.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Interfaces\\IDiemGiaoHangRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IDiemGiaoHangRepository.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Interfaces\\IDiemGiaoHangRepository.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IDiemGiaoHangRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvxwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:39:29.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "INguoiDungRepository.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Interfaces\\INguoiDungRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\INguoiDungRepository.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Interfaces\\INguoiDungRepository.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\INguoiDungRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T04:14:47.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IDatabaseHelper.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Helper\\Interfaces\\IDatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DAL\\Helper\\Interfaces\\IDatabaseHelper.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Helper\\Interfaces\\IDatabaseHelper.cs",
+              "RelativeToolTip": "DAL\\Helper\\Interfaces\\IDatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T04:14:38.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ITuyenDuongBusiness.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\Interfaces\\ITuyenDuongBusiness.cs",
+              "RelativeDocumentMoniker": "BLL\\Interfaces\\ITuyenDuongBusiness.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\Interfaces\\ITuyenDuongBusiness.cs",
+              "RelativeToolTip": "BLL\\Interfaces\\ITuyenDuongBusiness.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAUwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T03:52:47.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ITaiXeRepository.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Interfaces\\ITaiXeRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\ITaiXeRepository.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Interfaces\\ITaiXeRepository.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\ITaiXeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T03:49:10.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ITuyenDuongRepository.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Interfaces\\ITuyenDuongRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\ITuyenDuongRepository.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Interfaces\\ITuyenDuongRepository.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\ITuyenDuongRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T03:52:28.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "TuyenDuongBusiness.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\TuyenDuongBusiness.cs",
+              "RelativeDocumentMoniker": "BLL\\TuyenDuongBusiness.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\TuyenDuongBusiness.cs",
+              "RelativeToolTip": "BLL\\TuyenDuongBusiness.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAmwD4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T03:52:36.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "TaiXeBusiness.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\TaiXeBusiness.cs",
+              "RelativeDocumentMoniker": "BLL\\TaiXeBusiness.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\TaiXeBusiness.cs",
+              "RelativeToolTip": "BLL\\TaiXeBusiness.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T03:49:35.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "TaiXeRepository.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\TaiXeRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\TaiXeRepository.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\TaiXeRepository.cs",
+              "RelativeToolTip": "DAL\\TaiXeRepository.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAwG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T03:49:03.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "TuyenDuongModel.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\TuyenDuongModel.cs",
+              "RelativeDocumentMoniker": "Models\\TuyenDuongModel.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\TuyenDuongModel.cs",
+              "RelativeToolTip": "Models\\TuyenDuongModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T03:48:32.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "TaiXeModel.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\TaiXeModel.cs",
+              "RelativeDocumentMoniker": "Models\\TaiXeModel.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\TaiXeModel.cs",
+              "RelativeToolTip": "Models\\TaiXeModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T03:48:10.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ITaiXeBusiness.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\Interfaces\\ITaiXeBusiness.cs",
+              "RelativeDocumentMoniker": "BLL\\Interfaces\\ITaiXeBusiness.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\Interfaces\\ITaiXeBusiness.cs",
+              "RelativeToolTip": "BLL\\Interfaces\\ITaiXeBusiness.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T03:50:00.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "DonVanChuyenSearchRequest.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\SearchRequest\\DonVanChuyenSearchRequest.cs",
+              "RelativeDocumentMoniker": "Models\\SearchRequest\\DonVanChuyenSearchRequest.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\SearchRequest\\DonVanChuyenSearchRequest.cs",
+              "RelativeToolTip": "Models\\SearchRequest\\DonVanChuyenSearchRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:46:14.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "TaiXeSearchRequest.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\SearchRequest\\TaiXeSearchRequest.cs",
+              "RelativeDocumentMoniker": "Models\\SearchRequest\\TaiXeSearchRequest.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\Models\\SearchRequest\\TaiXeSearchRequest.cs",
+              "RelativeToolTip": "Models\\SearchRequest\\TaiXeSearchRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:46:16.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "IDonVanChuyenRepository.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Interfaces\\IDonVanChuyenRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IDonVanChuyenRepository.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Interfaces\\IDonVanChuyenRepository.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IDonVanChuyenRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:48:04.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "DonVanChuyenBusiness.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\DonVanChuyenBusiness.cs",
+              "RelativeDocumentMoniker": "BLL\\DonVanChuyenBusiness.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\DonVanChuyenBusiness.cs",
+              "RelativeToolTip": "BLL\\DonVanChuyenBusiness.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:46:48.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IDonVanChuyenBusiness.cs",
+              "DocumentMoniker": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\Interfaces\\IDonVanChuyenBusiness.cs",
+              "RelativeDocumentMoniker": "BLL\\Interfaces\\IDonVanChuyenBusiness.cs",
+              "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\BLL\\Interfaces\\IDonVanChuyenBusiness.cs",
+              "RelativeToolTip": "BLL\\Interfaces\\IDonVanChuyenBusiness.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T02:47:33.561Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
