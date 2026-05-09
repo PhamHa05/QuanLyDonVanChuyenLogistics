@@ -1,4 +1,4 @@
-﻿using BLL.Interfaces;
+using BLL.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 using Models;
 using Logistics.API.Models.Request;
@@ -58,8 +58,15 @@ namespace Logistics.API.Controllers
         [HttpPut("update")]
         public IActionResult Update([FromBody] DonVanChuyenModel model)
         {
-            var result = _donVanChuyenBusiness.Update(model);
-            return Ok(new { success = result });
+            try
+            {
+                var result = _donVanChuyenBusiness.Update(model);
+                return Ok(new { success = result });
+            }
+            catch (System.Exception ex)
+            {
+                return BadRequest(new { success = false, message = ex.Message });
+            }
         }
 
         [HttpDelete("delete/{id}")]

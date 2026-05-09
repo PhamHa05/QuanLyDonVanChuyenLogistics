@@ -253,8 +253,7 @@
               "RelativeToolTip": "TestAPI\\Program.cs",
               "ViewState": "AgIAAFMAAAAAAAAAAAAlwGIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T03:01:29.957Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-24T03:01:29.957Z"
             },
             {
               "$type": "Document",
@@ -266,8 +265,7 @@
               "RelativeToolTip": "TestAPI\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-16T14:41:24.349Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-16T14:41:24.349Z"
             },
             {
               "$type": "Document",
@@ -291,8 +289,7 @@
               "RelativeToolTip": "Getway\\Program.cs",
               "ViewState": "AgIAAB4AAAAAAAAAAAAlwC0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-30T01:36:03.142Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-30T01:36:03.142Z"
             },
             {
               "$type": "Document",
@@ -314,7 +311,7 @@
               "RelativeDocumentMoniker": "DAL\\Helper\\DatabaseHelper.cs",
               "ToolTip": "E:\\Cong nghe web va ung dung\\BTL\\Backend\\DAL\\Helper\\DatabaseHelper.cs",
               "RelativeToolTip": "DAL\\Helper\\DatabaseHelper.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAlwDEAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAACIAAAAAAAAAAAAlwDAAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-23T04:14:36.843Z",
               "EditorCaption": ""

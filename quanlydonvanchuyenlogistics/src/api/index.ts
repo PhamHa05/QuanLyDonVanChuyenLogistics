@@ -85,5 +85,6 @@ export const suKienTrangThaiApi = {
 export const giaoDichCODApi = {
   getAll: () => axiosInstance.get('/GiaoDichCOD'),
   getByDon: (idDon: number) => axiosInstance.get(`/GiaoDichCOD/by-don/${idDon}`),
+  create: (data: any) => axiosInstance.post('/GiaoDichCOD/create', data),
   update: (data: any) => axiosInstance.put('/GiaoDichCOD/update', data),
 };

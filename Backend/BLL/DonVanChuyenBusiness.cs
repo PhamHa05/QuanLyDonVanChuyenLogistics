@@ -1,4 +1,4 @@
-﻿using BLL.Interfaces;
+using BLL.Interfaces;
 using DAL.Interfaces;
 using Models;
 using System;
@@ -10,7 +10,7 @@ namespace BLL
     {
         private readonly IDonVanChuyenRepository _res;
         // Các trạng thái hợp lệ theo constraint trong database
-        private readonly string[] allowedStatus = { "CHO_LAY_HANG", "DA_LAY_HANG", "DANG_GIAO", "GIAO_THANH_CONG", "THAT_BAI" };
+        private readonly string[] allowedStatus = { "CHO_LAY_HANG", "DA_LAY_HANG", "DANG_GIAO", "HOAN_THANH", "GIAO_THANH_CONG", "THAT_BAI" };
 
         public DonVanChuyenBusiness(IDonVanChuyenRepository res)
         {

@@ -1,5 +1,5 @@
 import React, { useEffect, useState, useCallback } from 'react';
-import { nguoiDungApi } from '../api';
+import { nguoiDungApi, taiXeApi } from '../api';
 
 const emptyForm = {
   maNguoiDung: 0,
@@ -16,8 +16,18 @@ const ROLE_INFO: Record<string, { label: string; badgeCls: string; badgeText: st
   KHACH:      { label: 'Khách hàng',     badgeCls: 'default', badgeText: '👤 Khách hàng' },
 };
 
+// Ánh xạ các giá trị vai trò khác nhau (cũ và mới) về phím chuẩn trong ROLE_INFO
+const NORMALIZE_ROLE = (r: string) => {
+    if (r === 'ADMIN' || r === 'Admin') return 'ADMIN';
+    if (r === 'DIEU_PHOI' || r === 'Dispatcher') return 'DIEU_PHOI';
+    if (r === 'TAI_XE' || r === 'Driver') return 'TAI_XE';
+    if (r === 'KHACH' || r === 'Customer') return 'KHACH';
+    return r;
+};
+
 function RoleBadge({ role }: { role: string }) {
-  const info = ROLE_INFO[role] || { label: role, badgeCls: 'default', badgeText: role };
+  const norm = NORMALIZE_ROLE(role);
+  const info = ROLE_INFO[norm] || { label: role, badgeCls: 'default', badgeText: role };
   return <span className={`badge badge-${info.badgeCls}`}>{info.badgeText}</span>;
 }
 
@@ -51,7 +61,7 @@ const NguoiDungPage = () => {
   const openEdit   = (item: any) => {
     setForm({
       ...item,
-      matKhau: '',  // Không hiển thị mật khẩu cũ
+      matKhau: '',  // Để trống nếu không muốn đổi mật khẩu
     });
     setIsEdit(true); setShowModal(true);
   };
@@ -106,7 +116,55 @@ const NguoiDungPage = () => {
     finally { setSaving(false); }
   };
 
-  const roleCount = (role: string) => data.filter(d => d.vaiTro === role).length;
+  const roleCount = (role: string) => {
+    return data.filter(d => NORMALIZE_ROLE(d.vaiTro) === role).length;
+  };
+
+  // Đồng bộ tất cả user TAI_XE vào bảng Tài xế
+  const [syncing, setSyncing] = useState(false);
+  const handleSyncDrivers = async () => {
+    if (!window.confirm('Hệ thống sẽ tự động thêm các tài khoản Tài xế chưa có trong danh sách Tài xế. Tiếp tục?')) return;
+    setSyncing(true);
+    try {
+      // Lấy danh sách user TAI_XE
+      const drivers = data.filter(d => NORMALIZE_ROLE(d.vaiTro) === 'TAI_XE');
+      if (drivers.length === 0) { alert('Không có tài khoản Tài xế nào!'); return; }
+
+      // Lấy danh sách tài xế hiện có
+      const txRes = await taiXeApi.search(1, 200);
+      const existingDrivers: any[] = txRes.data?.data || txRes.data || [];
+      const existingPhones = new Set(existingDrivers.map((t: any) => t.soDienThoai?.trim()));
+
+      // Tìm những tài xế chưa có
+      const missing = drivers.filter(d => !existingPhones.has(d.soDienThoai?.trim()));
+
+      if (missing.length === 0) {
+        alert(`✔️ Tất cả ${drivers.length} tài xế đã được đồng bộ!`);
+        return;
+      }
+
+      // Thêm từng tài xế còn thiếu
+      let successCount = 0;
+      for (const driver of missing) {
+        try {
+          await taiXeApi.create({
+            hoTen: driver.hoTen,
+            soDienThoai: driver.soDienThoai || '',
+            loaiPhuongTien: 'Xe máy',
+            bienSoXe: '',
+            dangSanSang: true
+          });
+          successCount++;
+        } catch (e) { console.error('Không thể tạo tài xế:', driver.hoTen, e); }
+      }
+
+      alert(`✔️ Đã đồng bộ thành công ${successCount}/${missing.length} tài xế mới!`);
+    } catch (err) {
+      alert('Lỗi khi đồng bộ tài xế!');
+    } finally {
+      setSyncing(false);
+    }
+  };
 
   return (
     <div>
@@ -117,9 +175,20 @@ const NguoiDungPage = () => {
             <h1>👥 Quản lý người dùng</h1>
             <p>Quản lý tài khoản và phân quyền trong hệ thống</p>
           </div>
-          <button className="btn btn-primary" id="nguoidung-create-btn" onClick={openCreate}>
-            ➕ Thêm người dùng
-          </button>
+          <div style={{ display: 'flex', gap: 10 }}>
+            <button
+              className="btn btn-secondary"
+              onClick={handleSyncDrivers}
+              disabled={syncing}
+              title="Tự động thêm tất cả tài khoản Tài xế chưa có trong danh sách Tài xế"
+              style={{ background: 'rgba(52,211,153,0.15)', color: '#34d399', border: '1px solid rgba(52,211,153,0.4)' }}
+            >
+              {syncing ? '⏳ Đang đồng bộ...' : '🔄 Đồng bộ Tài xế'}
+            </button>
+            <button className="btn btn-primary" id="nguoidung-create-btn" onClick={openCreate}>
+              ➕ Thêm người dùng
+            </button>
+          </div>
         </div>
       </div>
 
@@ -280,14 +349,13 @@ const NguoiDungPage = () => {
                     disabled={isEdit} />
                   {isEdit && <div className="form-hint">Không thể thay đổi tên đăng nhập</div>}
                 </div>
-                {!isEdit && (
-                  <div className="form-group">
-                    <label className="form-label">Mật khẩu <span className="required">*</span></label>
-                    <input className="form-control" type={showPw ? 'text' : 'password'}
-                      placeholder="Nhập mật khẩu..." value={form.matKhau}
-                      onChange={e => setForm({ ...form, matKhau: e.target.value })} />
-                  </div>
-                )}
+                <div className="form-group">
+                  <label className="form-label">{isEdit ? 'Mật khẩu mới' : 'Mật khẩu'} {!isEdit && <span className="required">*</span>}</label>
+                  <input className="form-control" type={showPw ? 'text' : 'password'}
+                    placeholder={isEdit ? "Để trống nếu không đổi" : "Nhập mật khẩu..."} value={form.matKhau}
+                    onChange={e => setForm({ ...form, matKhau: e.target.value })} />
+                  {isEdit && <div className="form-hint">Chỉ nhập nếu bạn muốn thay đổi mật khẩu cho người dùng này</div>}
+                </div>
               </div>
 
               <div className="form-section-title">📞 Thông tin liên hệ</div>

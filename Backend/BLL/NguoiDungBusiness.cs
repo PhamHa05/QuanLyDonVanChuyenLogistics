@@ -1,4 +1,4 @@
-﻿using BLL.Interfaces;
+using BLL.Interfaces;
 using DAL.Interfaces;
 using Models;
 using System;
@@ -12,10 +12,13 @@ namespace BLL
     public class NguoiDungBusiness : INguoiDungBusiness
     {
         private INguoiDungRepository _res;
+        private ITaiXeRepository _taiXeRes;
 
-        public NguoiDungBusiness(INguoiDungRepository res)
+
+        public NguoiDungBusiness(INguoiDungRepository res, ITaiXeRepository taiXeRes)
         {
             _res = res;
+            _taiXeRes = taiXeRes;
         }
 
         public NguoiDungModel Login(string tenDangNhap, string matKhau)
@@ -25,7 +28,22 @@ namespace BLL
 
         public bool Create(NguoiDungModel model)
         {
-            return _res.Create(model);
+            bool result = _res.Create(model);
+            
+            // Nếu tạo người dùng thành công và là tài xế, tự động tạo bản ghi bên bảng TaiXe
+            if (result && model.VaiTro == "TAI_XE")
+            {
+                _taiXeRes.Create(new TaiXeModel
+                {
+                    HoTen = model.HoTen,
+                    SoDienThoai = model.SoDienThoai,
+                    DangSanSang = true,
+                    LoaiPhuongTien = "Xe máy", // Mặc định
+                    BienSoXe = "Chưa cập nhật"
+                });
+            }
+            
+            return result;
         }
 
         public bool Update(NguoiDungModel model)

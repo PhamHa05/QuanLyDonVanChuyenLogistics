@@ -72,9 +72,9 @@ const PublicTrackingPage = () => {
   };
 
   return (
-    <div style={{ minHeight: '100vh', background: '#0f172a', color: '#f1f5f9', fontFamily: 'Inter, sans-serif' }}>
+    <div style={{ minHeight: '100vh', background: 'var(--dark-bg)', color: 'var(--text-primary)', fontFamily: 'Inter, sans-serif' }}>
       {/* Header */}
-      <header style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '20px 6%', background: '#1e293b', borderBottom: '1px solid #334155' }}>
+      <header style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '20px 6%', background: 'var(--card-bg)', borderBottom: '1px solid var(--card-border)' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
           <div style={{ background: 'linear-gradient(135deg, #3b82f6, #8b5cf6)', width: 40, height: 40, borderRadius: 10, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
             <Truck size={24} color="white" />
@@ -82,9 +82,9 @@ const PublicTrackingPage = () => {
           <h1 style={{ fontSize: 22, fontWeight: 700, margin: 0, letterSpacing: '-0.5px' }}>LogiTrack Express</h1>
         </div>
         <button 
-          onClick={() => navigate('/admin')}
-          style={{ background: 'transparent', border: '1px solid #475569', color: '#cbd5e1', padding: '8px 16px', borderRadius: 6, cursor: 'pointer', transition: 'all 0.2s', display: 'flex', alignItems: 'center', gap: 8 }}
-          onMouseOver={e => e.currentTarget.style.background = '#334155'}
+          onClick={() => navigate('/app')}
+          style={{ background: 'transparent', border: '1px solid var(--card-border2)', color: 'var(--text-secondary)', padding: '8px 16px', borderRadius: 6, cursor: 'pointer', transition: 'all 0.2s', display: 'flex', alignItems: 'center', gap: 8 }}
+          onMouseOver={e => e.currentTarget.style.background = 'var(--card-bg2)'}
           onMouseOut={e => e.currentTarget.style.background = 'transparent'}
         >
           <Search size={16} /> Đăng nhập Quản trị
@@ -94,10 +94,10 @@ const PublicTrackingPage = () => {
       {/* Hero Search Section */}
       <main style={{ padding: '60px 20px', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
         <div style={{ textAlign: 'center', maxWidth: 640, marginBottom: 40 }}>
-          <h2 style={{ fontSize: 42, fontWeight: 800, margin: '0 0 16px 0', background: 'linear-gradient(to right, #60a5fa, #a78bfa)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
+          <h2 style={{ fontSize: 42, fontWeight: 800, margin: '0 0 16px 0', background: 'linear-gradient(to right, #2563eb, #7c3aed)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
             Tra cứu hành trình đơn hàng
           </h2>
-          <p style={{ fontSize: 16, color: '#94a3b8', lineHeight: 1.6 }}>
+          <p style={{ fontSize: 16, color: 'var(--text-secondary)', lineHeight: 1.6 }}>
             Nhập mã vận đơn của bạn (VD: WB001, LOGI123) để theo dõi trạng thái giao hàng mới nhất từ hệ thống của chúng tôi.
           </p>
         </div>
@@ -110,12 +110,12 @@ const PublicTrackingPage = () => {
             onChange={e => setTrackingCode(e.target.value)}
             style={{ 
                width: '100%', padding: '18px 24px', paddingRight: 160,
-               fontSize: 18, background: '#1e293b', border: '2px solid #334155', borderRadius: 16,
-               color: '#fff', outline: 'none', transition: 'border-color 0.2s',
-               boxShadow: '0 10px 25px -5px rgba(0, 0, 0, 0.3)'
+               fontSize: 18, background: 'var(--card-bg)', border: '2px solid var(--card-border2)', borderRadius: 16,
+               color: 'var(--text-primary)', outline: 'none', transition: 'border-color 0.2s',
+               boxShadow: '0 10px 25px -5px rgba(0, 0, 0, 0.05)'
             }}
             onFocus={e => e.currentTarget.style.borderColor = '#3b82f6'}
-            onBlur={e => e.currentTarget.style.borderColor = '#334155'}
+            onBlur={e => e.currentTarget.style.borderColor = 'var(--card-border2)'}
           />
           <button 
             type="submit"
@@ -142,18 +142,18 @@ const PublicTrackingPage = () => {
 
         {/* Tracking Result */}
         {order && (
-          <div style={{ marginTop: 50, width: '100%', maxWidth: 800, background: '#1e293b', borderRadius: 20, border: '1px solid #334155', overflow: 'hidden', boxShadow: '0 20px 40px -10px rgba(0,0,0,0.4)' }}>
+          <div style={{ marginTop: 50, width: '100%', maxWidth: 800, background: 'var(--card-bg)', borderRadius: 20, border: '1px solid var(--card-border)', overflow: 'hidden', boxShadow: '0 20px 40px -10px rgba(0,0,0,0.1)' }}>
             
             {/* Order Status Header */}
-            <div style={{ padding: 30, background: 'rgba(15, 23, 42, 0.4)', borderBottom: '1px solid #334155', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 20 }}>
+            <div style={{ padding: 30, background: 'var(--card-bg2)', borderBottom: '1px solid var(--card-border)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 20 }}>
               <div>
-                <div style={{ fontSize: 13, color: '#94a3b8', marginBottom: 6, textTransform: 'uppercase', letterSpacing: 1 }}>Mã Vận Đơn</div>
+                <div style={{ fontSize: 13, color: 'var(--text-muted)', marginBottom: 6, textTransform: 'uppercase', letterSpacing: 1 }}>Mã Vận Đơn</div>
                 <div style={{ fontSize: 24, fontWeight: 700, display: 'flex', alignItems: 'center', gap: 10 }}>
                   {order.maVanDon} <span style={{ padding: '4px 10px', background: 'rgba(59, 130, 246, 0.1)', color: '#60a5fa', fontSize: 12, borderRadius: 20, fontWeight: 600 }}>Tuyến {order.tuyenDuongId || 'Chưa gán'}</span>
                 </div>
               </div>
               <div style={{ textAlign: 'right' }}>
-                <div style={{ fontSize: 13, color: '#94a3b8', marginBottom: 6, textTransform: 'uppercase', letterSpacing: 1 }}>Trạng Thái Hiện Tại</div>
+                <div style={{ fontSize: 13, color: 'var(--text-muted)', marginBottom: 6, textTransform: 'uppercase', letterSpacing: 1 }}>Trạng Thái Hiện Tại</div>
                 <div style={{ fontSize: 22, display: 'flex', alignItems: 'center', gap: 8, justifyContent: 'flex-end' }}>
                   {getStatusIcon(order.trangThai)} {statusLabel(order.trangThai)}
                 </div>
@@ -161,21 +161,21 @@ const PublicTrackingPage = () => {
             </div>
 
             {/* Address Info */}
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr auto 1fr', gap: 20, padding: 30, borderBottom: '1px solid #334155' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: '1fr auto 1fr', gap: 20, padding: 30, borderBottom: '1px solid var(--card-border)' }}>
               <div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 8, color: '#94a3b8', marginBottom: 12 }}><MapPin size={18} /> Gửi từ</div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 8, color: 'var(--text-muted)', marginBottom: 12 }}><MapPin size={18} /> Gửi từ</div>
                 <div style={{ fontWeight: 600, fontSize: 16, marginBottom: 4 }}>{order.tenNguoiGui}</div>
-                <div style={{ color: '#cbd5e1', fontSize: 14, lineHeight: 1.5 }}>{order.diaChiLayHang}</div>
-                <div style={{ color: '#64748b', fontSize: 13, marginTop: 4 }}>SĐT: {order.sdtNguoiGui?.slice(0, -3) + '***'}</div>
+                <div style={{ color: 'var(--text-secondary)', fontSize: 14, lineHeight: 1.5 }}>{order.diaChiLayHang}</div>
+                <div style={{ color: 'var(--text-muted)', fontSize: 13, marginTop: 4 }}>SĐT: {order.sdtNguoiGui?.slice(0, -3) + '***'}</div>
               </div>
-              <div style={{ display: 'flex', alignItems: 'center', color: '#475569' }}>
+              <div style={{ display: 'flex', alignItems: 'center', color: 'var(--text-muted)' }}>
                 <ArrowRight size={32} />
               </div>
               <div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 8, color: '#94a3b8', marginBottom: 12 }}><MapPin size={18} /> Giao đến</div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 8, color: 'var(--text-muted)', marginBottom: 12 }}><MapPin size={18} /> Giao đến</div>
                 <div style={{ fontWeight: 600, fontSize: 16, marginBottom: 4 }}>{order.tenNguoiNhan}</div>
-                <div style={{ color: '#cbd5e1', fontSize: 14, lineHeight: 1.5 }}>{order.diaChiGiaoHang}</div>
-                <div style={{ color: '#64748b', fontSize: 13, marginTop: 4 }}>SĐT: {order.sdtNguoiNhan?.slice(0, -3) + '***'}</div>
+                <div style={{ color: 'var(--text-secondary)', fontSize: 14, lineHeight: 1.5 }}>{order.diaChiGiaoHang}</div>
+                <div style={{ color: 'var(--text-muted)', fontSize: 13, marginTop: 4 }}>SĐT: {order.sdtNguoiNhan?.slice(0, -3) + '***'}</div>
               </div>
             </div>
 
@@ -187,7 +187,7 @@ const PublicTrackingPage = () => {
               
               <div style={{ position: 'relative' }}>
                 {events.length === 0 ? (
-                  <div style={{ color: '#94a3b8', fontStyle: 'italic', textAlign: 'center', padding: 20 }}>Đơn hàng này chưa có sự kiện lịch sử nào.</div>
+                  <div style={{ color: 'var(--text-muted)', fontStyle: 'italic', textAlign: 'center', padding: 20 }}>Đơn hàng này chưa có sự kiện lịch sử nào.</div>
                 ) : (
                   events.map((ev, idx) => {
                     const isLast = idx === events.length - 1;
@@ -195,22 +195,22 @@ const PublicTrackingPage = () => {
                     return (
                       <div key={ev.id} style={{ display: 'flex', gap: 24, position: 'relative', paddingBottom: isLast ? 0 : 36 }}>
                         {/* Timeline Line */}
-                        {!isLast && <div style={{ position: 'absolute', left: 8, top: 24, bottom: -8, width: 2, background: idx === 0 ? '#3b82f6' : '#334155' }} />}
+                        {!isLast && <div style={{ position: 'absolute', left: 8, top: 24, bottom: -8, width: 2, background: idx === 0 ? '#3b82f6' : 'var(--card-border)' }} />}
                         
                         {/* Timeline Dot */}
-                        <div style={{ position: 'relative', zIndex: 2, width: 18, height: 18, borderRadius: '50%', background: idx === 0 ? '#3b82f6' : '#1e293b', border: `4px solid ${idx === 0 ? 'rgba(59, 130, 246, 0.3)' : '#334155'}`, marginTop: 2, flexShrink: 0 }} />
+                        <div style={{ position: 'relative', zIndex: 2, width: 18, height: 18, borderRadius: '50%', background: idx === 0 ? '#3b82f6' : 'var(--card-bg2)', border: `4px solid ${idx === 0 ? 'rgba(59, 130, 246, 0.3)' : 'var(--card-border)'}`, marginTop: 2, flexShrink: 0 }} />
                         
                         <div style={{ flex: 1 }}>
                           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 6 }}>
-                            <div style={{ fontWeight: 600, color: idx === 0 ? '#f8fafc' : '#cbd5e1', fontSize: 15 }}>
+                            <div style={{ fontWeight: 600, color: idx === 0 ? 'var(--text-primary)' : 'var(--text-secondary)', fontSize: 15 }}>
                               {statusLabel(ev.trangThaiMoi)}
                             </div>
-                            <div style={{ display: 'flex', alignItems: 'center', gap: 6, color: '#64748b', fontSize: 13 }}>
+                            <div style={{ display: 'flex', alignItems: 'center', gap: 6, color: 'var(--text-muted)', fontSize: 13 }}>
                               <Calendar size={12} />
                               {date.toLocaleString('vi-VN')}
                             </div>
                           </div>
-                          <div style={{ color: '#94a3b8', fontSize: 14 }}>
+                          <div style={{ color: 'var(--text-muted)', fontSize: 14 }}>
                             {ev.ghiChu || 'Cập nhật hệ thống: Chuyển trạng thái'}
                           </div>
                           {ev.urlChuKy && (

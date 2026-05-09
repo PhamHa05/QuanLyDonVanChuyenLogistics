@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 
 namespace Models
@@ -16,8 +16,10 @@ namespace Models
         public string LoaiHang { get; set; }
         public decimal KhoiLuong { get; set; }
         public decimal TienThuHo { get; set; }
+        public decimal PhiVanChuyen { get; set; }
         public string LoaiDichVu { get; set; }
         public string TrangThai { get; set; }
+        public string GhiChu { get; set; }
         public long? IdTaiXe { get; set; }
         public long? IdTuyenDuong { get; set; }
         public DateTime ThoiGianTao { get; set; }

@@ -1,5 +1,5 @@
 import React, { useEffect, useState, useCallback } from 'react';
-import { taiXeApi } from '../api';
+import { taiXeApi, donVanChuyenApi } from '../api';
 import { toast } from 'react-toastify';
 import { Search, Phone, Edit, Trash2, Plus, RefreshCw, Loader2, User, Car } from 'lucide-react';
 import { useForm } from 'react-hook-form';
@@ -8,16 +8,13 @@ import * as z from 'zod';
 
 const VEHICLE_TYPES = ['Xe máy', 'Xe tải 1 tấn', 'Xe tải 2 tấn', 'Xe tải 5 tấn', 'Xe van'];
 
-// 1. Khai báo Schema Validation bằng Zod
+// 1. Khai báo Schema Validation bằng Zod - nới lỏng để tương thích dữ liệu cũ
 const schema = z.object({
   id: z.number().optional(),
   hoTen: z.string().min(1, 'Họ tên không được để trống').max(150, 'Họ tên quá dài'),
-  soDienThoai: z.string()
-    .regex(/((^(\+84|84|0|0084){1})(3|5|7|8|9))+([0-9]{8})$/, 'Số điện thoại không hợp lệ')
-    .or(z.literal(''))
-    .optional(),
+  soDienThoai: z.string().optional().or(z.literal('')),
   loaiPhuongTien: z.string().optional().or(z.literal('')),
-  bienSoXe: z.string().min(1, 'Biển số xe không được để trống').min(6, 'Biển số xe quá ngắn'),
+  bienSoXe: z.string().optional().or(z.literal('')),  // Không bắt buộc
   dangSanSang: z.boolean().default(true),
 });
 
@@ -101,13 +98,33 @@ const TaiXePage = () => {
   };
 
   const handleDelete = async (item: any) => {
-    if (!window.confirm(`Xác nhận xóa tài xế ${item.hoTen}? Hành động này không thể hoàn tác.`)) return;
-    try { 
-      await taiXeApi.delete(item.id); 
-      toast.success('Xóa tài xế thành công!');
-      fetchData(); 
+    if (!window.confirm(`Xác nhận xóa tài xế "${item.hoTen}" khỏi danh sách?`)) return;
+    try {
+      // Kiểm tra tài xế có đơn hàng đang hoạt động không
+      const res = await donVanChuyenApi.search(1, 100);
+      const allOrders: any[] = res.data?.data || res.data || [];
+      const activeOrders = allOrders.filter(
+        (o: any) => Number(o.idTaiXe) === Number(item.id) &&
+        ['CHO_LAY_HANG', 'DANG_GIAO', 'DA_LAY_HANG'].includes(o.trangThai)
+      );
+
+      if (activeOrders.length > 0) {
+        toast.error(`Không thể xóa! Tài xế "${item.hoTen}" đang có ${activeOrders.length} đơn hàng chưa hoàn thành.`);
+        return;
+      }
+
+      // Thử xóa
+      await taiXeApi.delete(item.id);
+      toast.success(`Đã xóa tài xế "${item.hoTen}" thành công!`);
+      fetchData();
+    } catch (err: any) {
+      const msg = err?.response?.data?.message || '';
+      if (msg.includes('FK') || msg.includes('REFERENCE') || err?.response?.status === 500) {
+        toast.error(`Không thể xóa! Tài xế "${item.hoTen}" có liên kết với dữ liệu đơn hàng cũ. Hãy xóa/chuyển các đơn hàng đã hoàn thành trước.`);
+      } else {
+        toast.error('Xóa thất bại: ' + (msg || 'Lỗi không xác định'));
+      }
     }
-    catch { toast.error('Xóa thất bại! Tài xế này có thể đang tồn tại trong các đơn vận chuyển.'); }
   };
 
   const totalPages = Math.ceil(total / 10);

@@ -59,25 +59,36 @@ namespace DAL
         {
             string sql = @"UPDATE NguoiDung SET
                           HoTen = @HoTen,
-                          MatKhau = @MatKhau,
                           VaiTro = @VaiTro,
                           Email = @Email,
                           SoDienThoai = @SoDienThoai,
                           DiaChi = @DiaChi,
-                          TrangThai = @TrangThai
-                          WHERE MaNguoiDung = @MaNguoiDung";
+                          TrangThai = @TrangThai";
+            
+            if (!string.IsNullOrEmpty(model.MatKhau))
+            {
+                sql += ", MatKhau = @MatKhau";
+            }
 
-            int result = _dbHelper.ExecuteNonQuery(sql, new SqlParameter[]
+            sql += " WHERE MaNguoiDung = @MaNguoiDung";
+
+            var parameters = new List<SqlParameter>
             {
                 new SqlParameter("@MaNguoiDung", model.MaNguoiDung),
-                new SqlParameter("@HoTen", model.HoTen),
-                new SqlParameter("@MatKhau", model.MatKhau),
-                new SqlParameter("@VaiTro", model.VaiTro),
-                new SqlParameter("@Email", model.Email),
+                new SqlParameter("@HoTen", model.HoTen ?? (object)DBNull.Value),
+                new SqlParameter("@VaiTro", model.VaiTro ?? (object)DBNull.Value),
+                new SqlParameter("@Email", model.Email ?? (object)DBNull.Value),
                 new SqlParameter("@SoDienThoai", model.SoDienThoai ?? ""),
                 new SqlParameter("@DiaChi", model.DiaChi ?? ""),
                 new SqlParameter("@TrangThai", model.TrangThai ?? "HOAT_DONG")
-            });
+            };
+
+            if (!string.IsNullOrEmpty(model.MatKhau))
+            {
+                parameters.Add(new SqlParameter("@MatKhau", model.MatKhau));
+            }
+
+            int result = _dbHelper.ExecuteNonQuery(sql, parameters.ToArray());
 
             return result > 0;
         }

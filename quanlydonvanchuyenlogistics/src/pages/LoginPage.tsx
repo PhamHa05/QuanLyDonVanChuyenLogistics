@@ -1,9 +1,11 @@
 import React, { useState } from 'react';
 import { nguoiDungApi } from '../api';
 import { useAuth } from '../context/AuthContext';
+import { useNavigate } from 'react-router-dom';
 
 const LoginPage = () => {
   const { login } = useAuth();
+  const navigate = useNavigate();
   const [form, setForm] = useState({ tenDangNhap: '', matKhau: '' });
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
@@ -25,6 +27,13 @@ const LoginPage = () => {
       setLoading(false);
     }
   };
+
+  const DEMO_ACCOUNTS = [
+    { role: '👑 Admin',      user: 'admin',      pw: '123456',      color: '#c084fc' },
+    { role: '📋 Điều phối',  user: 'dieuphoi01', pw: 'dieuphoi123', color: '#38bdf8' },
+    { role: '🚗 Tài xế',     user: 'xinchao',    pw: '123456',      color: '#34d399' },
+    { role: '👤 Khách hàng', user: 'Ha1234',     pw: '123456',      color: '#fb923c' },
+  ];
 
   return (
     <div className="login-page">
@@ -113,22 +122,36 @@ const LoginPage = () => {
           </button>
         </form>
 
-        {/* Demo accounts */}
+        {/* Nút đăng ký */}
+        <div style={{ textAlign: 'center', marginTop: 16, paddingTop: 14, borderTop: '1px solid var(--card-border)' }}>
+          <span style={{ fontSize: 13, color: 'var(--text-muted)' }}>Chưa có tài khoản? </span>
+          <button
+            type="button"
+            id="goto-register-btn"
+            onClick={() => navigate('/register')}
+            style={{
+              background: 'none', border: 'none', cursor: 'pointer',
+              color: 'var(--primary)', fontWeight: 700, fontSize: 13,
+              textDecoration: 'underline', fontFamily: 'inherit',
+            }}
+          >
+            Đăng ký ngay →
+          </button>
+        </div>
+
+        {/* Demo accounts — 2x2 grid */}
         <div style={{
-          marginTop: 22,
+          marginTop: 16,
           padding: '14px',
           background: 'rgba(99,102,241,0.06)',
           border: '1px solid rgba(99,102,241,0.18)',
           borderRadius: 'var(--radius-sm)',
         }}>
-          <p style={{ fontSize: 11, color: 'var(--text-muted)', marginBottom: 8, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.5px' }}>
+          <p style={{ fontSize: 11, color: 'var(--text-muted)', marginBottom: 10, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.5px' }}>
             📌 Tài khoản demo — nhấn để điền nhanh
           </p>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
-            {[
-              { role: '👑 Admin', user: 'admin', pw: '123456', color: '#c084fc' },
-              { role: '📋 Điều phối', user: 'dieuphoi01', pw: 'dieuphoi123', color: '#38bdf8' },
-            ].map(acc => (
+            {DEMO_ACCOUNTS.map(acc => (
               <button
                 key={acc.user}
                 type="button"
@@ -136,7 +159,7 @@ const LoginPage = () => {
                 onClick={() => setForm({ tenDangNhap: acc.user, matKhau: acc.pw })}
                 style={{
                   background: 'var(--card-bg2)',
-                  border: '1px solid var(--card-border2)',
+                  border: `1px solid ${acc.color}33`,
                   borderRadius: 'var(--radius-xs)',
                   padding: '8px 10px',
                   cursor: 'pointer',

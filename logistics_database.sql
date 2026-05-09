@@ -92,6 +92,8 @@ BEGIN
         LoaiHang         NVARCHAR(100)  NULL,         -- VD: 'Hàng vỡ', 'Điện tử', 'Thực phẩm'
         KhoiLuong        DECIMAL(8,2)   NOT NULL DEFAULT 0,
         TienThuHo        DECIMAL(15,2)  NOT NULL DEFAULT 0, -- Số tiền COD cần thu
+        PhiVanChuyen     DECIMAL(15,2)  NOT NULL DEFAULT 0, -- Cước phí vận chuyển (doanh thu của công ty)
+        GhiChu           NVARCHAR(MAX)  NULL,               -- Ghi chú hoặc lý do sự cố thất bại
         LoaiDichVu       NVARCHAR(100)  NULL,         -- VD: 'Hỏa tốc', 'Tiêu chuẩn'
         TrangThai        NVARCHAR(50)   NOT NULL DEFAULT 'CHO_LAY_HANG',
                          -- 'CHO_LAY_HANG' | 'DANG_GIAO' | 'HOAN_THANH'
@@ -209,4 +211,85 @@ GO
 PRINT N'✅ Database LogisticsDB đã được tạo thành công!';
 PRINT N'✅ 7 bảng đã được tạo: NguoiDung, TaiXe, TuyenDuong, DonVanChuyen, DiemGiaoHang, SuKienTrangThai, GiaoDichCOD';
 PRINT N'✅ Dữ liệu mẫu đã được thêm vào.';
+GO
+
+
+USE LogisticsDB;
+GO
+
+-- Chỉ thêm nếu cột chưa tồn tại
+IF NOT EXISTS (SELECT 1 FROM sys.columns WHERE object_id = OBJECT_ID('DonVanChuyen') AND name = 'PhiVanChuyen')
+    ALTER TABLE DonVanChuyen ADD PhiVanChuyen DECIMAL(15,2) NOT NULL DEFAULT 0;
+
+IF NOT EXISTS (SELECT 1 FROM sys.columns WHERE object_id = OBJECT_ID('DonVanChuyen') AND name = 'GhiChu')
+    ALTER TABLE DonVanChuyen ADD GhiChu NVARCHAR(MAX) NULL;
+
+PRINT N'✅ Cập nhật thành công!';
+GO
+
+
+USE LogisticsDB;
+GO
+
+-- BƯỚC 1: Thêm cột nếu chưa có (an toàn, có IF NOT EXISTS)
+IF NOT EXISTS (SELECT 1 FROM sys.columns WHERE object_id = OBJECT_ID('DonVanChuyen') AND name = 'PhiVanChuyen')
+    ALTER TABLE DonVanChuyen ADD PhiVanChuyen DECIMAL(15,2) NOT NULL DEFAULT 0;
+
+IF NOT EXISTS (SELECT 1 FROM sys.columns WHERE object_id = OBJECT_ID('DonVanChuyen') AND name = 'GhiChu')
+    ALTER TABLE DonVanChuyen ADD GhiChu NVARCHAR(MAX) NULL;
+GO
+
+-- BƯỚC 2: Cập nhật cước phí cho TẤT CẢ đơn cũ đang = 0
+-- Công thức: Tiêu chuẩn = 15.000đ + 5.000đ/kg trên 0.5kg
+--            Nhanh       = x1.5,   Hỏa tốc = x2.5
+UPDATE DonVanChuyen
+SET PhiVanChuyen = CASE
+    WHEN LoaiDichVu = 'HOA_TOC' THEN ROUND(
+        (15000 + CASE WHEN KhoiLuong > 0.5 THEN (KhoiLuong - 0.5) * 5000 ELSE 0 END) * 2.5, 0)
+    WHEN LoaiDichVu = 'NHANH' THEN ROUND(
+        (15000 + CASE WHEN KhoiLuong > 0.5 THEN (KhoiLuong - 0.5) * 5000 ELSE 0 END) * 1.5, 0)
+    ELSE ROUND(
+        15000 + CASE WHEN KhoiLuong > 0.5 THEN (KhoiLuong - 0.5) * 5000 ELSE 0 END, 0)
+END
+WHERE PhiVanChuyen = 0;
+
+PRINT N'✅ Đã cập nhật cước phí cho ' + CAST(@@ROWCOUNT AS NVARCHAR) + N' đơn hàng cũ!';
+GO
+
+
+USE LogisticsDB;
+GO
+
+-- Thêm cột (an toàn, có kiểm tra tồn tại)
+IF NOT EXISTS (SELECT 1 FROM sys.columns WHERE object_id = OBJECT_ID('DonVanChuyen') AND name = 'PhiVanChuyen')
+    ALTER TABLE DonVanChuyen ADD PhiVanChuyen DECIMAL(15,2) NOT NULL DEFAULT 0;
+
+IF NOT EXISTS (SELECT 1 FROM sys.columns WHERE object_id = OBJECT_ID('DonVanChuyen') AND name = 'GhiChu')
+    ALTER TABLE DonVanChuyen ADD GhiChu NVARCHAR(MAX) NULL;
+GO
+
+-- Tính lại cước phí cho toàn bộ đơn cũ đang = 0
+UPDATE DonVanChuyen SET PhiVanChuyen =
+  CASE 
+    WHEN LoaiDichVu = 'HOA_TOC' THEN ROUND((15000 + CASE WHEN KhoiLuong>0.5 THEN (KhoiLuong-0.5)*5000 ELSE 0 END)*2.5, 0)
+    WHEN LoaiDichVu = 'NHANH'   THEN ROUND((15000 + CASE WHEN KhoiLuong>0.5 THEN (KhoiLuong-0.5)*5000 ELSE 0 END)*1.5, 0)
+    ELSE ROUND(15000 + CASE WHEN KhoiLuong>0.5 THEN (KhoiLuong-0.5)*5000 ELSE 0 END, 0)
+  END
+WHERE PhiVanChuyen = 0;
+
+PRINT N'Xong! Đã cập nhật ' + CAST(@@ROWCOUNT AS NVARCHAR) + N' đơn hàng.';
+GO
+
+
+USE LogisticsDB;
+GO
+
+-- Thêm 2 cột điểm đầu/cuối vào bảng TuyenDuong
+IF NOT EXISTS (SELECT 1 FROM sys.columns WHERE object_id = OBJECT_ID('TuyenDuong') AND name = 'DiemDau')
+    ALTER TABLE TuyenDuong ADD DiemDau NVARCHAR(200) NULL;
+
+IF NOT EXISTS (SELECT 1 FROM sys.columns WHERE object_id = OBJECT_ID('TuyenDuong') AND name = 'DiemCuoi')
+    ALTER TABLE TuyenDuong ADD DiemCuoi NVARCHAR(200) NULL;
+
+PRINT N'✅ Đã thêm cột DiemDau và DiemCuoi vào TuyenDuong!';
 GO

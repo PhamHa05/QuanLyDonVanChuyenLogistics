@@ -1,4 +1,4 @@
-﻿using DAL.Helper;
+using DAL.Helper;
 using DAL.Helper.Interfaces;
 using DAL.Interfaces;
 using Microsoft.Data.SqlClient;
@@ -19,7 +19,7 @@ namespace DAL
             _dbHelper = dbHelper;
         }
 
-        private readonly string[] allowedStatus = { "CHO_LAY_HANG", "DANG_GIAO", "HOAN_THANH" };
+        private readonly string[] allowedStatus = { "CHO_LAY_HANG", "DA_LAY_HANG", "DANG_GIAO", "HOAN_THANH", "GIAO_THANH_CONG", "THAT_BAI" };
 
         public bool Create(DonVanChuyenModel model)
         {
@@ -35,12 +35,12 @@ namespace DAL
                 INSERT INTO DonVanChuyen
                 (MaVanDon, TenNguoiGui, SdtNguoiGui, DiaChiLayHang,
                  TenNguoiNhan, SdtNguoiNhan, DiaChiGiaoHang, LoaiHang,
-                 KhoiLuong, TienThuHo, LoaiDichVu, TrangThai,
+                 KhoiLuong, TienThuHo, PhiVanChuyen, LoaiDichVu, TrangThai, GhiChu,
                  IdTaiXe, IdTuyenDuong, ThoiGianTao, ThoiGianCapNhat)
                 VALUES
                 (@MaVanDon, @TenNguoiGui, @SdtNguoiGui, @DiaChiLayHang,
                  @TenNguoiNhan, @SdtNguoiNhan, @DiaChiGiaoHang, @LoaiHang,
-                 @KhoiLuong, @TienThuHo, @LoaiDichVu, @TrangThai,
+                 @KhoiLuong, @TienThuHo, @PhiVanChuyen, @LoaiDichVu, @TrangThai, @GhiChu,
                  @IdTaiXe, @IdTuyenDuong, @ThoiGianTao, @ThoiGianCapNhat)";
 
             var result = _dbHelper.ExecuteNonQuery(sql, new SqlParameter[]
@@ -55,8 +55,10 @@ namespace DAL
                 new SqlParameter("@LoaiHang", model.LoaiHang ?? (object)DBNull.Value),
                 new SqlParameter("@KhoiLuong", model.KhoiLuong),
                 new SqlParameter("@TienThuHo", model.TienThuHo),
+                new SqlParameter("@PhiVanChuyen", model.PhiVanChuyen),
                 new SqlParameter("@LoaiDichVu", model.LoaiDichVu ?? (object)DBNull.Value),
                 new SqlParameter("@TrangThai", model.TrangThai),
+                new SqlParameter("@GhiChu", model.GhiChu ?? (object)DBNull.Value),
                 new SqlParameter("@IdTaiXe", model.IdTaiXe.HasValue ? (object)model.IdTaiXe.Value : DBNull.Value),
                 new SqlParameter("@IdTuyenDuong", model.IdTuyenDuong.HasValue ? (object)model.IdTuyenDuong.Value : DBNull.Value),
                 new SqlParameter("@ThoiGianTao", model.ThoiGianTao),
@@ -87,8 +89,10 @@ namespace DAL
                     LoaiHang = @LoaiHang,
                     KhoiLuong = @KhoiLuong,
                     TienThuHo = @TienThuHo,
+                    PhiVanChuyen = @PhiVanChuyen,
                     LoaiDichVu = @LoaiDichVu,
                     TrangThai = @TrangThai,
+                    GhiChu = @GhiChu,
                     IdTaiXe = @IdTaiXe,
                     IdTuyenDuong = @IdTuyenDuong,
                     ThoiGianCapNhat = @ThoiGianCapNhat
@@ -107,8 +111,10 @@ namespace DAL
                 new SqlParameter("@LoaiHang", model.LoaiHang ?? (object)DBNull.Value),
                 new SqlParameter("@KhoiLuong", model.KhoiLuong),
                 new SqlParameter("@TienThuHo", model.TienThuHo),
+                new SqlParameter("@PhiVanChuyen", model.PhiVanChuyen),
                 new SqlParameter("@LoaiDichVu", model.LoaiDichVu ?? (object)DBNull.Value),
                 new SqlParameter("@TrangThai", model.TrangThai),
+                new SqlParameter("@GhiChu", model.GhiChu ?? (object)DBNull.Value),
                 new SqlParameter("@IdTaiXe", model.IdTaiXe.HasValue ? (object)model.IdTaiXe.Value : DBNull.Value),
                 new SqlParameter("@IdTuyenDuong", model.IdTuyenDuong.HasValue ? (object)model.IdTuyenDuong.Value : DBNull.Value),
                 new SqlParameter("@ThoiGianCapNhat", model.ThoiGianCapNhat)
